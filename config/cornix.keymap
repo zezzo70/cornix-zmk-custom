@@ -106,7 +106,7 @@
         zero_at: zero_at {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&kp 0>, <&kp JP_AT>;
+            bindings = <&kp N0>, <&kp JP_AT>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
     };
