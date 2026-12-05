@@ -1,0 +1,31 @@
+#pragma once
+
+#define JP_CARET EQUAL        // ^
+#define JP_YEN   INT3         // ¥
+#define JP_AT    LBKT         // @
+#define JP_LBKT  RBKT         // [
+#define JP_RBKT  NUHS         // ]
+#define JP_COLON SQT          // :
+#define JP_SEMI  SEMI         // ;
+#define JP_BSLH  INT1         // (backslash)
+#define JP_EXCL  LS(N1)       // !
+#define JP_DQT   LS(N2)       // "
+#define JP_HASH  LS(N3)       // #
+#define JP_DLLR  LS(N4)       // $
+#define JP_PRCNT LS(N5)       // %
+#define JP_AMPS  LS(N6)       // &
+#define JP_SQT   LS(N7)       // '
+#define JP_LPAR  LS(N8)       // (
+#define JP_RPAR  LS(N9)       // )
+#define JP_LBRC  LS(JP_LBKT)  // {
+#define JP_RBRC  LS(JP_RBKT)  // }
+#define JP_LT    LS(COMMA)    // <
+#define JP_RT    LS(DOT)      // >
+#define JP_EQUAL LS(MINUS)    // =
+#define JP_PLUS  LS(SEMI)     // +
+#define JP_ASTRK LS(JP_COLON) // *
+#define JP_QMARK LS(SLASH)    // ?
+#define JP_UNDER LS(JP_BSLH)  // _
+#define JP_TILDE LS(JP_CARET) // ~
+#define JP_PIPE  LS(JP_YEN)   // |
+#define JP_GRAVE LS(JP_AT)    // `
