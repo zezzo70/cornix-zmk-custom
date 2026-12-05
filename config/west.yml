@@ -24,13 +24,13 @@ manifest:
       revision: main
       clone-depth: 1
     - name: zmk-adaptive-key
-      path: modules/zmk/adaptive-key
+      remote: urob    
       revision: main
     - name: zmk-auto-layer
       remote: urob    
       revision: main
     - name: zmk-tri-state
-      path: modules/zmk/tri-state
+      remote: urob    
       revision: main
     - name: zmk-dongle-display
       remote: englmaxi
