@@ -67,6 +67,9 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
 
 &mt { MT_CORE };
 
+MASK_MODS(masked_home, (MOD_LCTL), &kp HOME)
+MASK_MODS(masked_end,  (MOD_LCTL), &kp END)
+
 #define NAV_LEFT  &mt_home 0   LEFT  // Tap: left  | Long-tap: start of line.
 #define NAV_RIGHT &mt_end 0    RIGHT // Tap: right | Long-tap: end   of line.
 #define NAV_UP    &mt LC(HOME) UP    // Tap: up    | Long-tap: start of doc.
@@ -77,9 +80,6 @@ MAKE_HRM(hmr, &kp, &kp, KEYS_L THUMBS) // Right-hand HRMs.
 // Mask CTRL on left/right hold to avoid accidental jumps to start/end of doc.
 #define MASK_MODS(NAME, MODS, BINDING)                                         \
   ZMK_MOD_MORPH(NAME, bindings = <BINDING>, <BINDING>; mods = <MODS>;)
-
-MASK_MODS(masked_home, (MOD_LCTL), &kp HOME)
-MASK_MODS(masked_end,  (MOD_LCTL), &kp END)
 
 ZMK_HOLD_TAP(mt_home, bindings = <&masked_home>, <&kp>; MT_CORE)
 ZMK_HOLD_TAP(mt_end, bindings = <&masked_end>, <&kp>; MT_CORE)
@@ -234,7 +234,7 @@ ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(C)>, <&kp LC(X)>;
             display-name = "Naginata";
             bindings = <
 // ╭────────────────┬────────────────┬────────────────┬────────────────┬────────────────┬────────────────╮                                 ╭────────────────┬────────────────┬────────────────┬────────────────┬────────────────┬────────────────╮
-    &tab_esc         &ng Q            &ng W            &ng E            &ng R            &ng T                                              &ng Y            &ng U            &ng I            &ng O            &ng P            &bs_del
+    &ng F15          &ng Q            &ng W            &ng E            &ng R            &ng T                                              &ng Y            &ng U            &ng I            &ng O            &ng P            &bs_del
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤                                 ┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
     &mt LCTL GRAVE   &ng A            &ng S            &ng D            &ng F            &ng G                                              &ng H            &ng J            &ng K            &ng L            &ng SEMI         &kp ENTER
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┬────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
