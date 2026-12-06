@@ -145,6 +145,9 @@ SIMPLE_MORPH(cln_semi, SFT, &kp JP_COLON, &kp JP_SEMI)
 // Tap: SQT | Shft + tap: DQT.
 SIMPLE_MORPH(sqt_dqt, SFT, &kp JP_SQT, &kp JP_DQT)
 
+// Tap: STAR | Shft + tap: PLUS.
+SIMPLE_MORPH(str_pls, SFT, &kp JP_ASTRK, &kp JP_PLUS)
+
 // Tap: space | Shift + tap: dot -> space -> sticky shift | Hold: nav layer.
 ZMK_HOLD_TAP(lt_spc, bindings = <&mo>, <&spc_morph>; flavor = "balanced";
              tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
@@ -229,7 +232,7 @@ ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(C)>, <&kp LC(X)>;
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┬────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
     &kp LSHFT        &kp Z            &kp X            &kp C            &kp V            &kp B            &none            &none            &kp N            &kp M            &kp COMMA        &kp DOT          &kp UP           &qexcl
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┴────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
-    &kp LCTL         &kp LGUI         &kp LALT         &mo SYM          SMART_NUM        &lt_spc NAV 0                                      &lt SYM ENTER    MAGIC_SHIFT      &tog ONISHI      &kp LEFT         &kp DOWN         &kp RIGHT
+    &kp LCTL         &kp LGUI         &kp LALT         &tog ONISHI      &lt_spc NAV 0    &lt SYM ENTER                                      &mo SYM          MAGIC_SHIFT      SMART_NUM        &kp LEFT         &kp DOWN         &kp RIGHT
 // ╰────────────────┴────────────────┴────────────────┴────────────────┴────────────────┴────────────────╯                                 ╰────────────────┴────────────────┴────────────────┴────────────────┴────────────────┴────────────────╯
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -261,7 +264,7 @@ ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(C)>, <&kp LC(X)>;
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┬────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
     &kp LSHFT        &kp Z            &kp X            &kp C            &kp V            &kp SEMI         ___              ___              &kp G            &kp D            &kp M            &kp J            &kp UP           &qexcl
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┴────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
-    &kp LCTL         &kp LGUI         &kp LALT         &mo SYM          &lt_spc NAV 0    &lt 5 ENTER                                        &lt SYM ENTER    MAGIC_SHIFT      &tog ONISHI      &kp LEFT         &kp DOWN         &kp RIGHT
+    &kp LCTL         &kp LGUI         &kp LALT         &tog ONISHI      &lt_spc NAV 0    &lt SYM ENTER                                      &mo SYM          MAGIC_SHIFT      SMART_NUM        &kp LEFT         &kp DOWN         &kp RIGHT
 // ╰────────────────┴────────────────┴────────────────┴────────────────┴────────────────┴────────────────╯                                 ╰────────────────┴────────────────┴────────────────┴────────────────┴────────────────┴────────────────╯
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
