@@ -7,7 +7,7 @@
  │ LH5 LH4 LH3     LH2 LH1 LH0     │     RH0 RH1 RH2     RH0 RH1 RH2 │
  ╰─────────────────────────────────┴─────────────────────────────────╯ */
 
-#define COMBO_TERM_FAST 18
+#define COMBO_TERM_FAST 24
 #define COMBO_IDLE_FAST 150
 
 /* Horizontal combos - left hand */

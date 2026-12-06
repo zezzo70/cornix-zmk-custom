@@ -207,7 +207,6 @@ ZMK_TAP_DANCE(copy_cut, bindings = <&kp LC(C)>, <&kp LC(X)>;
             #binding-cells = <0>;
             bindings = <&kp TAB>, <&kp ESC>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
-            keep-mods = <(MOD_RSFT)>;
         };
     };
 
