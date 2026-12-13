@@ -41,7 +41,7 @@
 
 &num_word {
   continue-list = <BSPC DEL DOT COMMA FSLH MINUS>;
-}
+};
 
 /* Homerow mods */
 
